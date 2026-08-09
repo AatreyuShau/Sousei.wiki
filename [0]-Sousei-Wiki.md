@@ -9,9 +9,9 @@ It replaces standard noise-matching constraints with a cellular Voronoi sampling
 
 | **Wiki Page** | **Description** |
 | :--- | :--- |
-| **[ Setup & Dependency](Dependency-Setup)** | Adding Sousei as a Gradle dependency in your mod project |
-| **[ Voronoi Biomes Guide](Voronoi-Biomes)** | Complete JSON specification for placing biomes using Sousei |
-| **[ Surface Rules Guide](Surface-Rules)** | Guide on custom Surface Rules |
+| **[ Setup & Dependency](%5B1%5D-Dependency-Setup)** | Adding Sousei as a Gradle dependency in your mod project |
+| **[ Voronoi Biomes Guide](%5B2%5D-Voronoi-Biomes)** | Complete JSON specification for placing biomes using Sousei |
+| **[ Surface Rules Guide](%5B3%5D-Surface-Rules)** | Guide on custom Surface Rules |
 
 ---
 
