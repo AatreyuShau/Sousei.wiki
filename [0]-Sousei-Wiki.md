@@ -1,7 +1,7 @@
 
 **Sousei** is a lightweight, server-side framework library designed to simplify biome generation and surface block placement across all Minecraft dimensions
 
-It replaces standard noise-matching constraints with a cellular Voronoi sampling engine that supports multi-condition filtering, natural border distortion, and zero-allocation hot-loop performance
+It replaces standard noise-matching constraints with a cellular Voronoi sampling engine that supports multi-condition filtering and natural border distortion
 
 ---
 
