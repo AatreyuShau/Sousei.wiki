@@ -18,6 +18,7 @@ It replaces standard noise-matching constraints with a cellular Voronoi sampling
 ## Core Features
 
 - **Universal Dimension Support**: Inject biomes seamlessly into the Overworld, Nether, The End, or custom dimensions
-- **Data-Driven Configuration**: Fully configurable via JSON datapacks loaded under `data/<namespace>/`
+- **Data-Driven Configuration**: Fully configurable via JSON datapacks loaded under `data/<namespace>/` for both biome and surface rules
 - **Smooth Voronoi Boundaries**: Organic domain warping prevents harsh rectangular chunk edges
-- **Vanilla Compatibility**: Works cleanly with vanilla surface rule codecs and noise generation settings
+- **Fine Placement Control**: Minimize micro-biomes and provide better shaping control (size, spacing, rarity, y clamp, biome parenting)
+- **Compatibility**: Designed to provide better compatibility with vanilla datapacks and other mods
