@@ -27,7 +27,7 @@ Place your Voronoi biome JSON files under: `data/<namespace>/voronoi_biomes/<ent
 | `max_y` | Integer | *Optional* | `320` | Maximum height ($Y$-level) bound for 3D sampling |
 | `climate` | Object | *Optional* | All ranges `[-1.0, 1.0]` | Contains climate bound objects (`min` / `max`) for `temperature`, `humidity`, `continentalness`, `erosion`, `depth`, and `weirdness` |
 | `valid_parent_biomes` | Array | *Optional* | `null` (All) | Array of biome registry keys this entry is allowed to override or replace |
-| `dimensions` | Array | *Optional* | Overworld, Nether, End, Custom | Array of dimension registry keys where this entry is allowed to generate |
+| `dimensions` | Array | *Optional* | Overworld, Nether, End | Array of dimension registry keys where this entry is allowed to generate |
 
 ---
 
