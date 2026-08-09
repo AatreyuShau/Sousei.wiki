@@ -5,7 +5,7 @@ Sousei uses a custom cellular Voronoi sampling engine to place biomes. This syst
 
 ## File Location
 
-Place your Voronoi biome JSON files under: `data//voronoi_biomes/.json`
+Place your Voronoi biome JSON files under: `data/<namespace>/voronoi_biomes/<entryname>.json`
 
 > **Note**: `<entryname>` can be named **anything** (e.g., `volcanic_peaks.json`, `maki.json`). All JSON files inside `voronoi_biomes/` are loaded automatically.
 
@@ -48,7 +48,7 @@ Inside the `climate` object, you can specify `min` and `max` floating-point boun
 
 ## Complete Example
 
-`data/<namespace>/voronoi_biomes/maki.json`
+`data/<namespace>/voronoi_biomes/<entryname>.json`
 
 ```json
 {
