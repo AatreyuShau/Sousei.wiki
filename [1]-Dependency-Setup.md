@@ -9,7 +9,7 @@ Add **JitPack** to your `repositories` block, then declare Sousei in your `depen
 ```gradle
 repositories {
     mavenCentral()
-    maven { url '[https://jitpack.io](https://jitpack.io)' }
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
