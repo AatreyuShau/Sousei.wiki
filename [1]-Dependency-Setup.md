@@ -13,6 +13,6 @@ repositories {
 }
 
 dependencies {
-	implementation 'com.github.AatreyuShau:Sousei:StableRelease'
+	implementation 'com.github.AatreyuShau:Sousei:Stable'
 }
 ```
